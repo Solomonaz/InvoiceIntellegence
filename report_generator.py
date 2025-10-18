@@ -1,7 +1,89 @@
-"""
-Report Generator Module
-Creates Excel spreadsheets and PDF reports with visualizations
-"""
+import logging
+from typing import List, Dict
+from datetime import datetime
+
+
+def _create_summary_sheet(ws, invoices: List[Dict], currency: str):
+    """Create summary sheet with all invoices - COMPREHENSIVE"""
+    from openpyxl.styles import Font, PatternFill, Alignment
+    
+    # Title
+    ws['A1'] = "Invoice Intelligence - Comprehensive Summary Report"
+    ws['A1'].font = Font(size=16, bold=True)
+    ws['A2'] = f"Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
+    
+    # Headers - COMPREHENSIVE
+    headers = [
+        'File Name', 'Type', 'Vendor', 'Invoice #', 'PO #', 'Date', 'Due Date',
+        'Amount', 'Currency', 'Subtotal', 'Tax', 'Tax Rate%', 'Discount', 'Shipping',
+        'Tax Deductible', 'Tax Deduct %', 'Items', 'Customer', 'Payment Method', 
+        'Payment Terms', 'Vendor Email', 'Vendor Phone', 'Status'
+    ]
+    ws.append([])  # Empty row
+    ws.append(headers)
+    
+    header_row = ws.max_row
+    for col in range(1, len(headers) + 1):
+        cell = ws.cell(header_row, col)
+        cell.font = Font(bold=True, color="FFFFFF")
+        cell.fill = PatternFill(start_color="4472C4", end_color="4472C4", fill_type="solid")
+        cell.alignment = Alignment(horizontal="center")
+    
+    # Data rows
+    for inv in invoices:
+        ws.append([
+            inv.get('file_name', 'N/A'),
+            inv.get('file_type', 'pdf').upper(),
+            inv.get('vendor', 'Unknown'),
+            inv.get('invoice_number', 'N/A'),
+            inv.get('purchase_order', 'N/A'),
+            inv.get('date', 'N/A'),
+            inv.get('due_date', 'N/A'),
+            inv.get('total_amount') or 0,
+            inv.get('currency', currency),
+            inv.get('subtotal') or 0,
+            inv.get('tax_amount') or 0,
+            inv.get('tax_rate') or 0,
+            inv.get('discount_amount') or 0,
+            inv.get('shipping_amount') or 0,
+            inv.get('tax_deductible_total') or 0,
+            inv.get('tax_deductible_percentage') or 0,
+            len(inv.get('line_items', [])),
+            inv.get('customer_name', 'N/A'),
+            inv.get('payment_method', 'N/A'),
+            inv.get('payment_terms', 'N/A'),
+            inv.get('vendor_email', 'N/A'),
+            inv.get('vendor_phone', 'N/A'),
+            'Success' if inv.get('extraction_success') else 'Failed'
+        ])
+    
+    # Add totals
+    ws.append([])
+    total_row = ws.max_row
+    ws[f'A{total_row}'] = 'TOTAL'
+    ws[f'A{total_row}'].font = Font(bold=True)
+    ws[f'H{total_row}'] = sum((inv.get('total_amount') or 0) for inv in invoices)
+    ws[f'H{total_row}'].font = Font(bold=True)
+    ws[f'J{total_row}'] = sum((inv.get('subtotal') or 0) for inv in invoices)
+    ws[f'K{total_row}'] = sum((inv.get('tax_amount') or 0) for inv in invoices)
+    ws[f'M{total_row}'] = sum((inv.get('discount_amount') or 0) for inv in invoices)
+    ws[f'N{total_row}'] = sum((inv.get('shipping_amount') or 0) for inv in invoices)
+    ws[f'O{total_row}'] = sum((inv.get('tax_deductible_total') or 0) for inv in invoices)
+    ws[f'O{total_row}'].font = Font(bold=True, color="006400")
+    
+    # Adjust column widths
+    column_widths = {
+        'A': 25, 'B': 8, 'C': 25, 'D': 15, 'E': 12, 'F': 12, 'G': 12,
+        'H': 12, 'I': 10, 'J': 12, 'K': 12, 'L': 10, 'M': 12, 'N': 12,
+        'O': 15, 'P': 12, 'Q': 8, 'R': 20, 'S': 15, 'T': 15, 'U': 20, 'V': 15, 'W': 10
+    }
+    for col, width in column_widths.items():
+        ws.column_dimensions[col].width = width
+        """
+        Report Generator Module
+        Creates Excel spreadsheets and PDF reports with visualizations
+
+        """
 
 import pandas as pd
 import logging
@@ -65,6 +147,10 @@ def generate_excel_report(invoices: List[Dict], duplicates: List[Dict],
         if duplicates:
             ws_duplicates = wb.create_sheet("Duplicate Alerts")
             _create_duplicates_sheet(ws_duplicates, duplicates)
+        
+        # Sheet 7: Detailed Invoice Info (NEW - All extracted fields)
+        ws_details = wb.create_sheet("Detailed Info")
+        _create_detailed_info_sheet(ws_details, invoices)
         
         # Save workbook
         wb.save(output_path)
@@ -385,6 +471,93 @@ def _create_duplicates_sheet(ws, duplicates: List[Dict]):
     ws.column_dimensions['B'].width = 25
     ws.column_dimensions['C'].width = 25
     ws.column_dimensions['D'].width = 40
+
+
+def _create_detailed_info_sheet(ws, invoices: List[Dict]):
+    """Create detailed information sheet with ALL extracted fields"""
+    from openpyxl.styles import Font, PatternFill, Alignment
+    
+    # Title
+    ws['A1'] = "Detailed Invoice Information - All Extracted Fields"
+    ws['A1'].font = Font(size=14, bold=True)
+    ws['A2'] = "Complete extraction of every field found in the invoices"
+    
+    row = 4
+    
+    for i, inv in enumerate(invoices, 1):
+        # Invoice header
+        ws[f'A{row}'] = f"INVOICE {i}: {inv.get('file_name', 'N/A')}"
+        ws[f'A{row}'].font = Font(size=12, bold=True, color="FFFFFF")
+        ws[f'A{row}'].fill = PatternFill(start_color="4472C4", end_color="4472C4", fill_type="solid")
+        ws.merge_cells(f'A{row}:D{row}')
+        row += 1
+        
+        # All fields organized by category
+        fields = [
+            ('BASIC INFORMATION', [
+                ('File Type', inv.get('file_type', 'N/A')),
+                ('Invoice Number', inv.get('invoice_number', 'N/A')),
+                ('Purchase Order', inv.get('purchase_order', 'N/A')),
+                ('Date', inv.get('date', 'N/A')),
+                ('Due Date', inv.get('due_date', 'N/A')),
+            ]),
+            ('VENDOR INFORMATION', [
+                ('Vendor Name', inv.get('vendor', 'N/A')),
+                ('Vendor Address', inv.get('vendor_address', 'N/A')),
+                ('Vendor Phone', inv.get('vendor_phone', 'N/A')),
+                ('Vendor Email', inv.get('vendor_email', 'N/A')),
+                ('Vendor Website', inv.get('vendor_website', 'N/A')),
+                ('Vendor Tax ID', inv.get('vendor_tax_id', 'N/A')),
+            ]),
+            ('CUSTOMER INFORMATION', [
+                ('Customer Name', inv.get('customer_name', 'N/A')),
+                ('Customer Address', inv.get('customer_address', 'N/A')),
+            ]),
+            ('AMOUNTS & CURRENCY', [
+                ('Currency', inv.get('currency', 'N/A')),
+                ('Subtotal', inv.get('subtotal', 'N/A')),
+                ('Tax Amount', inv.get('tax_amount', 'N/A')),
+                ('Tax Rate', f"{inv.get('tax_rate', 'N/A')}%" if inv.get('tax_rate') else 'N/A'),
+                ('Discount', inv.get('discount_amount', 'N/A')),
+                ('Shipping', inv.get('shipping_amount', 'N/A')),
+                ('Total Amount', inv.get('total_amount', 'N/A')),
+                ('Tax Deductible Total', inv.get('tax_deductible_total', 0)),
+                ('Tax Deductible %', f"{inv.get('tax_deductible_percentage', 0):.1f}%"),
+            ]),
+            ('PAYMENT INFORMATION', [
+                ('Payment Method', inv.get('payment_method', 'N/A')),
+                ('Payment Terms', inv.get('payment_terms', 'N/A')),
+                ('Bank Details', str(inv.get('bank_details', 'N/A'))),
+            ]),
+            ('ADDITIONAL INFORMATION', [
+                ('Notes', inv.get('notes', 'N/A')),
+                ('Terms & Conditions', inv.get('terms_conditions', 'N/A')),
+                ('Line Items Count', len(inv.get('line_items', []))),
+            ]),
+        ]
+        
+        for section_title, section_fields in fields:
+            # Section header
+            ws[f'B{row}'] = section_title
+            ws[f'B{row}'].font = Font(bold=True, color="4472C4")
+            row += 1
+            
+            # Section fields
+            for field_name, field_value in section_fields:
+                ws[f'C{row}'] = field_name
+                ws[f'C{row}'].font = Font(italic=True)
+                ws[f'D{row}'] = field_value
+                row += 1
+            
+            row += 1  # Empty row between sections
+        
+        row += 2  # Extra space between invoices
+    
+    # Adjust widths
+    ws.column_dimensions['A'].width = 5
+    ws.column_dimensions['B'].width = 25
+    ws.column_dimensions['C'].width = 25
+    ws.column_dimensions['D'].width = 50
 
 
 def generate_pdf_report(invoices: List[Dict], currency: str = "USD", 

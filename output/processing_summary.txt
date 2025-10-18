@@ -2,7 +2,7 @@
 INVOICE INTELLIGENCE - DETAILED PROCESSING SUMMARY
 ======================================================================
 
-Processed Date: 2025-10-18 12:52:26
+Processed Date: 2025-10-18 19:48:26
 Total Invoices: 3
 Total Amount: USD 4,620.00
 Tax Year: 2025
@@ -26,7 +26,7 @@ TOP VENDORS:
 INDIVIDUAL INVOICES:
 ----------------------------------------------------------------------
 
-1. sample_invoice (1).pdf
+1. sample_invoice_1.pdf
    Vendor: Ltd.
    Invoice #: Bill
    Date: 2025-10-18

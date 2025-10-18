@@ -1,196 +1,56 @@
-[2025-10-18 09:41:14] INFO: ============================================================
-[2025-10-18 09:41:14] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
-[2025-10-18 09:41:14] INFO: ============================================================
-[2025-10-18 09:41:14] INFO: Business Category: Other
-[2025-10-18 09:41:14] INFO: Tax Year: 2025
-[2025-10-18 09:41:14] INFO: Currency: USD
-[2025-10-18 09:41:14] INFO: OCR Enabled: False
-[2025-10-18 09:41:14] INFO: API Key Present: No
-[2025-10-18 09:41:14] INFO: Found 2 invoice file(s)
-[2025-10-18 09:41:14] INFO: Starting extraction from 2 file(s)...
-[2025-10-18 09:41:15] INFO: Successfully extracted: 2/2 invoices
-[2025-10-18 09:41:15] INFO: Categorizing expenses with AI...
-[2025-10-18 09:41:18] INFO: Categorized 2 invoices
-[2025-10-18 09:41:18] INFO: Detecting duplicate invoices...
-[2025-10-18 09:41:18] INFO: No duplicates detected
-[2025-10-18 09:41:18] INFO: Generating Excel report...
-[2025-10-18 09:41:19] INFO: Excel report created: output/expenses_data.xlsx
-[2025-10-18 09:41:19] INFO: Generating PDF report...
-[2025-10-18 09:41:20] INFO: PDF report created: output/expense_report.pdf
-[2025-10-18 09:41:20] INFO: Generating tax-deductible summary...
-[2025-10-18 09:41:20] INFO: Tax summary created: output/tax_deductible_summary.pdf
-[2025-10-18 09:41:20] INFO: ============================================================
-[2025-10-18 09:41:20] INFO: PROCESSING COMPLETE - SUCCESS!
-[2025-10-18 09:41:20] INFO: ============================================================
-[2025-10-18 09:41:20] INFO: Total invoices processed: 2
-[2025-10-18 09:41:20] INFO: Total amount: USD 585.00
-[2025-10-18 09:41:20] INFO: Duplicates detected: 0
-[2025-10-18 09:41:20] INFO: All output files created successfully
-[2025-10-18 09:44:36] INFO: ============================================================
-[2025-10-18 09:44:36] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
-[2025-10-18 09:44:36] INFO: ============================================================
-[2025-10-18 09:44:36] INFO: Business Category: Other
-[2025-10-18 09:44:36] INFO: Tax Year: 2025
-[2025-10-18 09:44:36] INFO: Currency: USD
-[2025-10-18 09:44:36] INFO: OCR Enabled: False
-[2025-10-18 09:44:36] INFO: API Key Present: No
-[2025-10-18 09:44:36] INFO: Found 1 invoice file(s)
-[2025-10-18 09:44:36] INFO: Starting extraction from 1 file(s)...
-[2025-10-18 09:44:37] INFO: Successfully extracted: 1/1 invoices
-[2025-10-18 09:44:37] INFO: Categorizing expenses with AI...
-[2025-10-18 09:44:39] INFO: Categorized 1 invoices
-[2025-10-18 09:44:39] INFO: Detecting duplicate invoices...
-[2025-10-18 09:44:39] INFO: No duplicates detected
-[2025-10-18 09:44:39] INFO: Generating Excel report...
-[2025-10-18 09:44:39] INFO: Excel report created: output/expenses_data.xlsx
-[2025-10-18 09:44:39] INFO: Generating PDF report...
-[2025-10-18 09:44:40] INFO: PDF report created: output/expense_report.pdf
-[2025-10-18 09:44:40] INFO: Generating tax-deductible summary...
-[2025-10-18 09:44:40] INFO: Tax summary created: output/tax_deductible_summary.pdf
-[2025-10-18 09:44:40] INFO: ============================================================
-[2025-10-18 09:44:40] INFO: PROCESSING COMPLETE - SUCCESS!
-[2025-10-18 09:44:40] INFO: ============================================================
-[2025-10-18 09:44:40] INFO: Total invoices processed: 1
-[2025-10-18 09:44:40] INFO: Total amount: USD 0.00
-[2025-10-18 09:44:40] INFO: Duplicates detected: 0
-[2025-10-18 09:44:40] INFO: All output files created successfully
-[2025-10-18 09:45:43] INFO: ============================================================
-[2025-10-18 09:45:43] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
-[2025-10-18 09:45:43] INFO: ============================================================
-[2025-10-18 09:45:43] INFO: Business Category: Other
-[2025-10-18 09:45:43] INFO: Tax Year: 2025
-[2025-10-18 09:45:43] INFO: Currency: USD
-[2025-10-18 09:45:43] INFO: OCR Enabled: False
-[2025-10-18 09:45:43] INFO: API Key Present: No
-[2025-10-18 09:45:43] INFO: Found 1 invoice file(s)
-[2025-10-18 09:45:43] INFO: Starting extraction from 1 file(s)...
-[2025-10-18 09:45:44] INFO: Successfully extracted: 1/1 invoices
-[2025-10-18 09:45:44] INFO: Categorizing expenses with AI...
-[2025-10-18 09:45:46] INFO: Categorized 1 invoices
-[2025-10-18 09:45:46] INFO: Detecting duplicate invoices...
-[2025-10-18 09:45:46] INFO: No duplicates detected
-[2025-10-18 09:45:46] INFO: Generating Excel report...
-[2025-10-18 09:45:46] INFO: Excel report created: output/expenses_data.xlsx
-[2025-10-18 09:45:46] INFO: Generating PDF report...
-[2025-10-18 09:45:47] INFO: PDF report created: output/expense_report.pdf
-[2025-10-18 09:45:47] INFO: Generating tax-deductible summary...
-[2025-10-18 09:45:47] INFO: Tax summary created: output/tax_deductible_summary.pdf
-[2025-10-18 09:45:47] INFO: ============================================================
-[2025-10-18 09:45:47] INFO: PROCESSING COMPLETE - SUCCESS!
-[2025-10-18 09:45:47] INFO: ============================================================
-[2025-10-18 09:45:47] INFO: Total invoices processed: 1
-[2025-10-18 09:45:47] INFO: Total amount: USD 585.00
-[2025-10-18 09:45:47] INFO: Duplicates detected: 0
-[2025-10-18 09:45:47] INFO: All output files created successfully
-[2025-10-18 09:47:16] INFO: ============================================================
-[2025-10-18 09:47:16] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
-[2025-10-18 09:47:16] INFO: ============================================================
-[2025-10-18 09:47:16] INFO: Business Category: Other
-[2025-10-18 09:47:16] INFO: Tax Year: 2025
-[2025-10-18 09:47:16] INFO: Currency: USD
-[2025-10-18 09:47:16] INFO: OCR Enabled: False
-[2025-10-18 09:47:16] INFO: API Key Present: No
-[2025-10-18 09:47:16] INFO: Found 2 invoice file(s)
-[2025-10-18 09:47:16] INFO: Starting extraction from 2 file(s)...
-[2025-10-18 09:47:16] INFO: Successfully extracted: 2/2 invoices
-[2025-10-18 09:47:16] INFO: Categorizing expenses with AI...
-[2025-10-18 09:47:18] INFO: Categorized 2 invoices
-[2025-10-18 09:47:18] INFO: Detecting duplicate invoices...
-[2025-10-18 09:47:18] INFO: No duplicates detected
-[2025-10-18 09:47:18] INFO: Generating Excel report...
-[2025-10-18 09:47:18] INFO: Excel report created: output/expenses_data.xlsx
-[2025-10-18 09:47:18] INFO: Generating PDF report...
-[2025-10-18 09:47:19] INFO: PDF report created: output/expense_report.pdf
-[2025-10-18 09:47:19] INFO: Generating tax-deductible summary...
-[2025-10-18 09:47:19] INFO: Tax summary created: output/tax_deductible_summary.pdf
-[2025-10-18 09:47:19] INFO: ============================================================
-[2025-10-18 09:47:19] INFO: PROCESSING COMPLETE - SUCCESS!
-[2025-10-18 09:47:19] INFO: ============================================================
-[2025-10-18 09:47:19] INFO: Total invoices processed: 2
-[2025-10-18 09:47:19] INFO: Total amount: USD 1,185.00
-[2025-10-18 09:47:19] INFO: Duplicates detected: 0
-[2025-10-18 09:47:19] INFO: All output files created successfully
-[2025-10-18 09:50:50] INFO: ============================================================
-[2025-10-18 09:50:50] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
-[2025-10-18 09:50:50] INFO: ============================================================
-[2025-10-18 09:50:50] INFO: Business Category: Other
-[2025-10-18 09:50:50] INFO: Tax Year: 2025
-[2025-10-18 09:50:50] INFO: Currency: USD
-[2025-10-18 09:50:50] INFO: OCR Enabled: False
-[2025-10-18 09:50:50] INFO: API Key Present: No
-[2025-10-18 09:50:50] INFO: Found 2 invoice file(s)
-[2025-10-18 09:50:50] INFO: Starting extraction from 2 file(s)...
-[2025-10-18 09:50:50] INFO: Successfully extracted: 2/2 invoices
-[2025-10-18 09:50:50] INFO: Categorizing expenses with AI...
-[2025-10-18 09:50:53] INFO: Categorized 2 invoices
-[2025-10-18 09:50:53] INFO: Detecting duplicate invoices...
-[2025-10-18 09:50:53] INFO: No duplicates detected
-[2025-10-18 09:50:53] INFO: Generating Excel report...
-[2025-10-18 09:50:53] INFO: Excel report created: output/expenses_data.xlsx
-[2025-10-18 09:50:53] INFO: Generating PDF report...
-[2025-10-18 09:50:54] INFO: PDF report created: output/expense_report.pdf
-[2025-10-18 09:50:54] INFO: Generating tax-deductible summary...
-[2025-10-18 09:50:54] INFO: Tax summary created: output/tax_deductible_summary.pdf
-[2025-10-18 09:50:54] INFO: ============================================================
-[2025-10-18 09:50:54] INFO: PROCESSING COMPLETE - SUCCESS!
-[2025-10-18 09:50:54] INFO: ============================================================
-[2025-10-18 09:50:54] INFO: Total invoices processed: 2
-[2025-10-18 09:50:54] INFO: Total amount: USD 1,220.00
-[2025-10-18 09:50:54] INFO: Duplicates detected: 0
-[2025-10-18 09:50:54] INFO: All output files created successfully
-[2025-10-18 09:57:13] INFO: ============================================================
-[2025-10-18 09:57:13] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
-[2025-10-18 09:57:13] INFO: ============================================================
-[2025-10-18 09:57:13] INFO: Business Category: Other
-[2025-10-18 09:57:13] INFO: Tax Year: 2025
-[2025-10-18 09:57:13] INFO: Currency: USD
-[2025-10-18 09:57:13] INFO: OCR Enabled: False
-[2025-10-18 09:57:13] INFO: API Key Present: No
-[2025-10-18 09:57:13] INFO: Found 3 invoice file(s)
-[2025-10-18 09:57:13] INFO: Starting extraction from 3 file(s)...
-[2025-10-18 09:57:13] INFO: Successfully extracted: 3/3 invoices
-[2025-10-18 09:57:13] INFO: Categorizing expenses with AI...
-[2025-10-18 09:57:17] INFO: Categorized 3 invoices
-[2025-10-18 09:57:17] INFO: Detecting duplicate invoices...
-[2025-10-18 09:57:17] WARNING: Found 3 potential duplicate(s)
-[2025-10-18 09:57:17] INFO: Generating Excel report...
-[2025-10-18 09:57:17] INFO: Excel report created: output/expenses_data.xlsx
-[2025-10-18 09:57:17] INFO: Generating PDF report...
-[2025-10-18 09:57:19] INFO: PDF report created: output/expense_report.pdf
-[2025-10-18 09:57:19] INFO: Generating tax-deductible summary...
-[2025-10-18 09:57:19] INFO: Tax summary created: output/tax_deductible_summary.pdf
-[2025-10-18 09:57:19] INFO: ============================================================
-[2025-10-18 09:57:19] INFO: PROCESSING COMPLETE - SUCCESS!
-[2025-10-18 09:57:19] INFO: ============================================================
-[2025-10-18 09:57:19] INFO: Total invoices processed: 3
-[2025-10-18 09:57:19] INFO: Total amount: USD 4,620.00
-[2025-10-18 09:57:19] INFO: Duplicates detected: 3
-[2025-10-18 09:57:19] INFO: All output files created successfully
-[2025-10-18 12:52:13] INFO: ============================================================
-[2025-10-18 12:52:13] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
-[2025-10-18 12:52:13] INFO: ============================================================
-[2025-10-18 12:52:13] INFO: Business Category: Other
-[2025-10-18 12:52:13] INFO: Tax Year: 2025
-[2025-10-18 12:52:13] INFO: Currency: USD
-[2025-10-18 12:52:13] INFO: OCR Enabled: False
-[2025-10-18 12:52:13] INFO: API Key Present: No
-[2025-10-18 12:52:13] INFO: Found 3 invoice file(s)
-[2025-10-18 12:52:13] INFO: Starting extraction from 3 file(s)...
-[2025-10-18 12:52:13] INFO: Successfully extracted: 3/3 invoices
-[2025-10-18 12:52:13] INFO: Categorizing expenses with AI...
-[2025-10-18 12:52:21] INFO: Categorized 3 invoices
-[2025-10-18 12:52:21] INFO: Detecting duplicate invoices...
-[2025-10-18 12:52:21] WARNING: Found 3 potential duplicate(s)
-[2025-10-18 12:52:21] INFO: Generating Excel report...
-[2025-10-18 12:52:22] INFO: Excel report created: output/expenses_data.xlsx
-[2025-10-18 12:52:22] INFO: Generating PDF report...
-[2025-10-18 12:52:26] INFO: PDF report created: output/expense_report.pdf
-[2025-10-18 12:52:26] INFO: Generating tax-deductible summary...
-[2025-10-18 12:52:26] INFO: Tax summary created: output/tax_deductible_summary.pdf
-[2025-10-18 12:52:26] INFO: ============================================================
-[2025-10-18 12:52:26] INFO: PROCESSING COMPLETE - SUCCESS!
-[2025-10-18 12:52:26] INFO: ============================================================
-[2025-10-18 12:52:26] INFO: Total invoices processed: 3
-[2025-10-18 12:52:26] INFO: Total amount: USD 4,620.00
-[2025-10-18 12:52:26] INFO: Duplicates detected: 3
-[2025-10-18 12:52:26] INFO: All output files created successfully
+[2025-10-18 19:46:17] INFO: ============================================================
+[2025-10-18 19:46:17] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
+[2025-10-18 19:46:17] INFO: ============================================================
+[2025-10-18 19:46:17] INFO: Business Category: Other
+[2025-10-18 19:46:17] INFO: Tax Year: 2025
+[2025-10-18 19:46:17] INFO: Currency: USD
+[2025-10-18 19:46:17] INFO: OCR Enabled: False
+[2025-10-18 19:46:17] INFO: API Key Present: No
+[2025-10-18 19:46:17] INFO: Found 3 invoice file(s)
+[2025-10-18 19:46:17] INFO: Starting extraction from 3 file(s)...
+[2025-10-18 19:46:17] INFO: Successfully extracted: 3/3 invoices
+[2025-10-18 19:46:17] INFO: Categorizing expenses with AI...
+[2025-10-18 19:46:19] INFO: Categorized 3 invoices
+[2025-10-18 19:46:19] INFO: Detecting duplicate invoices...
+[2025-10-18 19:46:19] WARNING: Found 3 potential duplicate(s)
+[2025-10-18 19:46:19] INFO: Generating Excel report...
+[2025-10-18 19:46:19] INFO: Excel report created: output/expenses_data.xlsx
+[2025-10-18 19:46:19] INFO: Generating PDF report...
+[2025-10-18 19:46:20] INFO: PDF report created: output/expense_report.pdf
+[2025-10-18 19:46:20] INFO: Generating tax-deductible summary...
+[2025-10-18 19:46:20] INFO: Tax summary created: output/tax_deductible_summary.pdf
+[2025-10-18 19:46:20] INFO: ============================================================
+[2025-10-18 19:46:20] INFO: PROCESSING COMPLETE - SUCCESS!
+[2025-10-18 19:46:20] INFO: ============================================================
+[2025-10-18 19:46:20] INFO: Total invoices processed: 3
+[2025-10-18 19:46:20] INFO: Total amount: USD 4,620.00
+[2025-10-18 19:46:20] INFO: Duplicates detected: 3
+[2025-10-18 19:46:20] INFO: All output files created successfully
+[2025-10-18 19:48:23] INFO: ============================================================
+[2025-10-18 19:48:23] INFO: INVOICE INTELLIGENCE WIDGET - STARTING
+[2025-10-18 19:48:23] INFO: ============================================================
+[2025-10-18 19:48:23] INFO: Business Category: Other
+[2025-10-18 19:48:23] INFO: Tax Year: 2025
+[2025-10-18 19:48:23] INFO: Currency: USD
+[2025-10-18 19:48:23] INFO: OCR Enabled: False
+[2025-10-18 19:48:23] INFO: API Key Present: No
+[2025-10-18 19:48:23] INFO: Found 3 invoice file(s)
+[2025-10-18 19:48:23] INFO: Starting extraction from 3 file(s)...
+[2025-10-18 19:48:23] INFO: Successfully extracted: 3/3 invoices
+[2025-10-18 19:48:23] INFO: Categorizing expenses with AI...
+[2025-10-18 19:48:25] INFO: Categorized 3 invoices
+[2025-10-18 19:48:25] INFO: Detecting duplicate invoices...
+[2025-10-18 19:48:25] WARNING: Found 3 potential duplicate(s)
+[2025-10-18 19:48:25] INFO: Generating Excel report...
+[2025-10-18 19:48:25] INFO: Excel report created: output/expenses_data.xlsx
+[2025-10-18 19:48:25] INFO: Generating PDF report...
+[2025-10-18 19:48:26] INFO: PDF report created: output/expense_report.pdf
+[2025-10-18 19:48:26] INFO: Generating tax-deductible summary...
+[2025-10-18 19:48:26] INFO: Tax summary created: output/tax_deductible_summary.pdf
+[2025-10-18 19:48:26] INFO: ============================================================
+[2025-10-18 19:48:26] INFO: PROCESSING COMPLETE - SUCCESS!
+[2025-10-18 19:48:26] INFO: ============================================================
+[2025-10-18 19:48:26] INFO: Total invoices processed: 3
+[2025-10-18 19:48:26] INFO: Total amount: USD 4,620.00
+[2025-10-18 19:48:26] INFO: Duplicates detected: 3
+[2025-10-18 19:48:26] INFO: All output files created successfully
