@@ -1,0 +1,35 @@
+
+╔══════════════════════════════════════════════════════════════════╗
+║          INVOICE INTELLIGENCE - PROCESSING COMPLETE              ║
+╚══════════════════════════════════════════════════════════════════╝
+
+✅ SUCCESS! Your invoices have been processed.
+
+📊 SUMMARY:
+   • Invoices processed: 3
+   • Total amount: $4,620.00
+   ⚠️  Potential duplicates: 3
+
+📁 GENERATED FILES:
+
+   1. expenses_data.xlsx
+      Complete structured data with all invoices, categories, and analysis
+      
+   2. expense_report.pdf
+      Visual report with charts and category breakdown
+      
+   3. tax_deductible_summary.pdf
+      Summary of tax-deductible expenses by category
+      
+   4. processing_summary.txt
+      Detailed breakdown of all processed invoices
+      
+   5. processing_log.txt
+      Technical log of the processing steps
+
+💡 TIP: Open expenses_data.xlsx in Excel for detailed analysis and editing.
+
+⚠️  WARNING: 3 potential duplicate invoice(s) detected.
+   Check the 'Duplicates' sheet in expenses_data.xlsx
+
+✨ Thank you for using Invoice Intelligence!
